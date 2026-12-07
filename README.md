@@ -64,6 +64,7 @@ This is not a directory of crypto trading bots, token screens, payment routers, 
 
 ### Marketing
 
+* [Bazaar SEO & GEO](https://pjrpjr.github.io/bazaar-seo-geo/) — zero-key SERP waterfall, commercial-intent keyword clustering, and AI-visibility GEO audit with fail-closed verified-only billing ($0 on empty/WAF miss) and 10% repeat ArchiveCache pricing ($0.015 cold / $0.0015 repeat for SERP waterfall; $0.12 / $0.012 repeat for recursive GEO Dominator). Hosted MCP at `https://bazaar.fastmesh.dev/x402/cards/bazaar_seo_serp_waterfall_pro/mcp` (and `/x402/cards/bazaar_seo_geo_dominator_pro/mcp`, streamable HTTP, no key); `initialize` and `tools/list` are free, unpaid `tools/call` returns HTTP 402 with base64 `PAYMENT-REQUIRED` (USDC on Base via PayAI x402 v2); pass `PAYMENT-SIGNATURE` to execute and settle.
 * [CFP SEO Agent](https://agent.chiemgaufilms.com) — SEO data for agents: keyword metrics, difficulty and ideas, Google and Bing SERP, ranked keywords, keyword gap, domain overview, competitors, search intent, Google Trends, local business and page audit, from $0.02 per call. Hosted MCP at `https://agent.chiemgaufilms.com/mcp` (streamable HTTP, no key); `initialize` and `tools/list` are free, one sample keyword per day is free, and unpaid tool calls return an x402 payment error (USDC on Base).
 * [Social Intel](https://socialintel.dev) — Instagram influencer search by niche, country, city, and follower count. Hosted MCP at `https://socialintel.dev/mcp`. Paid `search_leads` via x402; `demo=true` is free.
 
