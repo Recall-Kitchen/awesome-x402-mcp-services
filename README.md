@@ -121,6 +121,7 @@ This is not a directory of crypto trading bots, token screens, payment routers, 
 
 ## Developers
 
+- [OLEG x402 Tools (x402.fored.id)](https://x402.fored.id) - 89 Base USDC x402 v2.18 routes & 173 remote MCP tools (`https://x402.fored.id/mcp`) for smart-contract security audits, x402 facilitator conformance, OSV CVE scans, and TLS/DNS/HTTP audits. ([GitHub](https://github.com/foredstudio/oleg-x402-tools))
 * [xpaysh/awesome-x402](https://github.com/xpaysh/awesome-x402)
   * [Quick Start Guides](https://github.com/xpaysh/awesome-x402?tab=readme-ov-file#-quickstart-guides)
   * [Example Applications](https://github.com/xpaysh/awesome-x402?tab=readme-ov-file#-example-applications)
