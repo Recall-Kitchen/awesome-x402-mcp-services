@@ -62,6 +62,7 @@ This is not a directory of crypto trading bots, token screens, payment routers, 
 
 ### Content
 
+* [GeoPulse x402](https://geopulse.psyverse.fun) — AI search readiness & GEO citation auditor for public sites: checks 8 AI crawlers in `robots.txt`, `/llms.txt` & `/llms-full.txt`, Schema.org `JSON-LD` entity graphs, and SSR word density. Hosted MCP at `https://geopulse.psyverse.fun/mcp` (streamable HTTP, no key; registry `io.github.gewenbo01-debug/geopulse-x402`); `initialize`, `tools/list`, `scan_geo_readiness`, and `analyze_html_geo` are free. Unpaid `deep_geo_audit` tool calls and `GET /api/geo-audit` return HTTP 402 with x402 v1+v2 accepts ($0.01 USDC on Base, `eip155:8453`). [Discovery](https://geopulse.psyverse.fun/.well-known/x402.json) · [OpenAPI](https://geopulse.psyverse.fun/openapi.json) · [GitHub](https://github.com/gewenbo01-debug/geopulse-x402)
 * [Penny Press](https://www.pennypress.org) — essays on freedom, economics and philosophy: free for humans to read, pay-per-read for AI agents. Hosted MCP at `https://www.pennypress.org/mcp` (streamable HTTP, no key). Unpaid tool calls return HTTP 402 (USDC on Base, $0.01–$0.05 per essay); sign the payment and retry.
 
 ### Marketing
