@@ -25,6 +25,7 @@ This is not a directory of crypto trading bots, token screens, payment routers, 
 ## Services
 
 ### Search
+- **[BountyPulse x402](https://bounty.psyverse.fun)** (`https://bounty.psyverse.fun/mcp`) — Zero-key Opire, Superteam & GitHub bounty + Web3 Grant radar with deterministic anti-slop saturation grading (`$0.003–$0.005` Base USDC).
 
 * [CyberWareX Agent Search](https://search.cyberwarex.com) — live web search for agents: ranked results with filters by age and site, search plus page text in one call, batch search, news briefs, cited short answers, and any URL read as clean markdown. Hosted MCP at `https://search.cyberwarex.com/mcp` (streamable HTTP, no key, 6 tools); 3 free calls a day per IP, then unpaid tool calls return the x402 invoice (USDC on Base, $0.001-$0.03 per call); pay and retry with `x_payment`.
 * [Keenable](https://docs.keenable.ai) — general web search and page fetch (clean markdown) for agents over Keenable's own index. Hosted MCP at `https://api.keenable.ai/mcp-public` (streamable HTTP, no key; tools `search_web_pages`, `fetch_page_content`); pay-per-request x402 routes `https://api.keenable.ai/v1/x402/search` and `/v1/x402/fetch` return 402 unpaid ($0.01 USDC on Base).
