@@ -63,6 +63,7 @@ This is not a directory of crypto trading bots, token screens, payment routers, 
 ### Content
 
 * [Penny Press](https://www.pennypress.org) — essays on freedom, economics and philosophy: free for humans to read, pay-per-read for AI agents. Hosted MCP at `https://www.pennypress.org/mcp` (streamable HTTP, no key). Unpaid tool calls return HTTP 402 (USDC on Base, $0.01–$0.05 per essay); sign the payment and retry.
+* [Vuto](https://vuto.ai/developers): uncensored AI reasoning, coding, image generation ($0.02/image), photo editing ($0.02/edit), and web search/fetch via `vuto-2` (524k context, $1/$0.03/$4 per 1M tokens). Hosted MCP at `https://vuto.ai/mcp` (streamable HTTP, no key for `initialize` and `tools/list`, 13 tools). Accountless x402 route `POST https://vuto.ai/v2/x402/key` returns HTTP 402 (USDC on Base, $5.00 prepaid key, x402 v2); pay with `PAYMENT-SIGNATURE` to receive a bearer API key with zero signup.
 
 ### Marketing
 
