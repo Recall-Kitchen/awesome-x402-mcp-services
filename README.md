@@ -75,6 +75,7 @@ This is not a directory of crypto trading bots, token screens, payment routers, 
 
 * [CFP SEO Agent](https://agent.chiemgaufilms.com) — SEO data for agents: keyword metrics, difficulty and ideas, Google and Bing SERP, ranked keywords, keyword gap, domain overview, competitors, search intent, Google Trends, local business and page audit, from $0.02 per call. Hosted MCP at `https://agent.chiemgaufilms.com/mcp` (streamable HTTP, no key); `initialize` and `tools/list` are free, one sample keyword per day is free, and unpaid tool calls return an x402 payment error (USDC on Base).
 * [Social Intel](https://socialintel.dev) — Instagram influencer search by niche, country, city, and follower count. Hosted MCP at `https://socialintel.dev/mcp`. Paid `search_leads` via x402; `demo=true` is free.
+* [XFeedAPI](https://xfeedapi.com/docs/x402) — look up public X posts and profiles. Hosted MCP at `https://mcp.xfeedapi.com/mcp` supports keyless discovery and uses an API key for data tools. Accountless x402 calls use the REST routes ($0.002 USDC on Base for a profile lookup).
 
 ### Monitoring
 
