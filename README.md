@@ -6,6 +6,7 @@ This is not a directory of crypto trading bots, token screens, payment routers, 
 
 ### Table of Contents
 
+* [Agent Utils x402 API & MCP](https://x402-agent-utils.steeling.workers.dev) — 26 pay-per-request utilities for AI agents (HTML-to-Markdown, SEO meta, DNS/RDAP domain intel, RSS digest, Base balances & tx decoder, token safety, multi-chain gas quote, DeFi chain TVL, x402 auditor, ENS/Basenames, GitHub audit, OpenAPI lint, HTTP probe, email auth, AI-readiness, JWT & cron; $0.002–$0.015). Hosted MCP at `https://x402-agent-utils.steeling.workers.dev/mcp` (streamable HTTP, no key, 26 tools); `initialize`, `tools/list`, and discovery endpoints are free, paid REST/MCP routes settle via x402 v2 USDC on Base. Open source (MIT): [laco-dev728/x402-agent-utils](https://github.com/laco-dev728/x402-agent-utils).
 * [Search](#search)
 * [News](#news)
 * [Web access](#web-access)
